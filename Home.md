@@ -20,4 +20,9 @@ Installasi NodeJS pada windows 10
       maka akan muncul versi dari NodeJs itu sendiri.
 
 4. cantumkan hasil instalasi berupa screenshoot versi nodejs dan npm yang berhasil dipasang
- 
+ ![image](https://user-images.githubusercontent.com/62321226/76935026-e9c49300-6922-11ea-9da2-2e73a9825fc8.png)
+![image](https://user-images.githubusercontent.com/62321226/76935096-0d87d900-6923-11ea-8148-8938260c02ea.png)
+![image](https://user-images.githubusercontent.com/62321226/76935141-24c6c680-6923-11ea-9604-69f74fff6182.png)
+![image](https://user-images.githubusercontent.com/62321226/76935176-34460f80-6923-11ea-803b-5b7ba92c6e05.png)
+![image](https://user-images.githubusercontent.com/62321226/76935202-43c55880-6923-11ea-96e9-e26968de7981.png)
+![image](https://user-images.githubusercontent.com/62321226/76935220-4c1d9380-6923-11ea-8f93-bc7b73bdc0ba.png)
