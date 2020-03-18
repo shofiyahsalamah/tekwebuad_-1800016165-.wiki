@@ -20,9 +20,11 @@ Installasi NodeJS pada windows 10
       maka akan muncul versi dari NodeJs itu sendiri.
 
 4. cantumkan hasil instalasi berupa screenshoot versi nodejs dan npm yang berhasil dipasang
- ![image](https://user-images.githubusercontent.com/62321226/76935026-e9c49300-6922-11ea-9da2-2e73a9825fc8.png)
-![image](https://user-images.githubusercontent.com/62321226/76935096-0d87d900-6923-11ea-8148-8938260c02ea.png)
-![image](https://user-images.githubusercontent.com/62321226/76935141-24c6c680-6923-11ea-9604-69f74fff6182.png)
-![image](https://user-images.githubusercontent.com/62321226/76935176-34460f80-6923-11ea-803b-5b7ba92c6e05.png)
-![image](https://user-images.githubusercontent.com/62321226/76935202-43c55880-6923-11ea-96e9-e26968de7981.png)
-![image](https://user-images.githubusercontent.com/62321226/76935220-4c1d9380-6923-11ea-8f93-bc7b73bdc0ba.png)
+![image](https://user-images.githubusercontent.com/62321226/76936100-e205ee00-6924-11ea-8bee-7080a07fd2c9.png)
+![image](https://user-images.githubusercontent.com/62321226/76936118-eb8f5600-6924-11ea-8e21-723efd43b494.png)
+![image](https://user-images.githubusercontent.com/62321226/76936163-0235ad00-6925-11ea-9ffc-2540d4f76d2e.png)
+![image](https://user-images.githubusercontent.com/62321226/76936187-0f529c00-6925-11ea-82ff-f17e3b7d9a16.png)
+![image](https://user-images.githubusercontent.com/62321226/76936205-17124080-6925-11ea-82ae-b75668620c50.png)
+![image](https://user-images.githubusercontent.com/62321226/76936229-22fe0280-6925-11ea-83fd-22cd92959b31.png)
+![image](https://user-images.githubusercontent.com/62321226/76936249-2e512e00-6925-11ea-8053-b56b23b031e4.png)
+
