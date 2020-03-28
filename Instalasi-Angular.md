@@ -3,6 +3,7 @@ langkah-langkah pengerjaan
 ![image](https://user-images.githubusercontent.com/62321226/77826036-98e14580-713f-11ea-87f5-e5717539a9c9.png)
 
 2. lalu pasang angular-CLi dengan menginstall di cmd,  ketikkan npm install -g @angular/cli
+![image](https://user-images.githubusercontent.com/62321226/77826095-00979080-7140-11ea-8888-3a2d331b127a.png)
 
 3. setelah proses installasi selesai. lalu cek dengan mengetikkan node -v, dan npm -v
 ![image](https://user-images.githubusercontent.com/62321226/77826036-98e14580-713f-11ea-87f5-e5717539a9c9.png)
