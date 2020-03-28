@@ -9,7 +9,11 @@ langkah-langkah pengerjaan
 ![image](https://user-images.githubusercontent.com/62321226/77826036-98e14580-713f-11ea-87f5-e5717539a9c9.png)
 
 4. lalu mendownload Git
+![image](https://user-images.githubusercontent.com/62321226/77826126-2e7cd500-7140-11ea-9114-921ced0c925c.png)
+
 5. lalu ke cmd dan ketikkan ng new dream1800016165, setlah itu enter dan di yes, lalu pilih css lalu enter. dan tunggu sampai proses selesai
+![image](https://user-images.githubusercontent.com/62321226/77826142-405e7800-7140-11ea-84f3-d39aac2a8b95.png)
+
 6. setelah proses selesai lalu ketikkan cd tekweb1800016165 lalu enter dan ketikkan lagi ng serve dan enter
 7. lalu ke data c dan menuju folder tekweb1800016165
 8. setelah itu buka applikasi sublime dan mengetikkan seperti pada gambar dibawah ini setelah itu save ke folder 9. tekweb1800016165 -> src -> app. save dengan format Halaman utama.html
