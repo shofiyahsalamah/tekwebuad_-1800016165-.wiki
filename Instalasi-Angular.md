@@ -1,5 +1,7 @@
 langkah-langkah pengerjaan
 1.pertama kita harus sudah memasang node.js dengan membuktikan dengan mengetik node -v, dan npm -v. di cmd untuk membuktikannya
+![image](https://user-images.githubusercontent.com/62321226/77824334-90374200-7134-11ea-9065-d5a7ca934322.png)
+
 2. lalu pasang angular-CLi dengan menginstall di cmd,  ketikkan npm install -g @angular/cli
 3. setelah proses installasi selesai. lalu cek dengan mengetikkan node -v, dan npm -v
 4. lalu mendownload Git
