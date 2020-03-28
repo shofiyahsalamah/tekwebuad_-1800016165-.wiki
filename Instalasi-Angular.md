@@ -15,7 +15,10 @@ langkah-langkah pengerjaan
 ![image](https://user-images.githubusercontent.com/62321226/77826142-405e7800-7140-11ea-84f3-d39aac2a8b95.png)
 
 6. setelah proses selesai lalu ketikkan cd tekweb1800016165 lalu enter dan ketikkan lagi ng serve dan enter
+![image](https://user-images.githubusercontent.com/62321226/77826222-afd46780-7140-11ea-9ea0-77d73072d85c.png)
+
 7. lalu ke data c dan menuju folder tekweb1800016165
+
 8. setelah itu buka applikasi sublime dan mengetikkan seperti pada gambar dibawah ini setelah itu save ke folder 9. tekweb1800016165 -> src -> app. save dengan format Halaman utama.html
 9. lalu kembali ke sublime dan open file app.component.ts untuk menyesuaikan dengan format Halaman utama
 10.setlah selesai ke google dan ketikkan locallhost4200. untuk melihat hasilnya
