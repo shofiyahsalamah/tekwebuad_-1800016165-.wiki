@@ -1,9 +1,12 @@
 langkah-langkah pengerjaan
 1.pertama kita harus sudah memasang node.js dengan membuktikan dengan mengetik node -v, dan npm -v. di cmd untuk membuktikannya
-![image](https://user-images.githubusercontent.com/62321226/77824334-90374200-7134-11ea-9065-d5a7ca934322.png)
+![image](https://user-images.githubusercontent.com/62321226/77826036-98e14580-713f-11ea-87f5-e5717539a9c9.png)
 
 2. lalu pasang angular-CLi dengan menginstall di cmd,  ketikkan npm install -g @angular/cli
+
 3. setelah proses installasi selesai. lalu cek dengan mengetikkan node -v, dan npm -v
+![image](https://user-images.githubusercontent.com/62321226/77826036-98e14580-713f-11ea-87f5-e5717539a9c9.png)
+
 4. lalu mendownload Git
 5. lalu ke cmd dan ketikkan ng new dream1800016165, setlah itu enter dan di yes, lalu pilih css lalu enter. dan tunggu sampai proses selesai
 6. setelah proses selesai lalu ketikkan cd tekweb1800016165 lalu enter dan ketikkan lagi ng serve dan enter
@@ -11,3 +14,4 @@ langkah-langkah pengerjaan
 8. setelah itu buka applikasi sublime dan mengetikkan seperti pada gambar dibawah ini setelah itu save ke folder 9. tekweb1800016165 -> src -> app. save dengan format Halaman utama.html
 9. lalu kembali ke sublime dan open file app.component.ts untuk menyesuaikan dengan format Halaman utama
 10.setlah selesai ke google dan ketikkan locallhost4200. untuk melihat hasilnya
+![image](https://user-images.githubusercontent.com/62321226/77824334-90374200-7134-11ea-9065-d5a7ca934322.png)
