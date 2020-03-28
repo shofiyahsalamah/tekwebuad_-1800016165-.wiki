@@ -23,5 +23,7 @@ langkah-langkah pengerjaan
 ![image](https://user-images.githubusercontent.com/62321226/77826295-1c4f6680-7141-11ea-880d-31f67429bf4d.png)
 
 9. lalu kembali ke sublime dan open file app.component.ts untuk menyesuaikan dengan format Halaman utama
+![image](https://user-images.githubusercontent.com/62321226/77826344-61739880-7141-11ea-8f7e-7df85c571a7b.png)
+
 10.setlah selesai ke google dan ketikkan locallhost4200. untuk melihat hasilnya
 ![image](https://user-images.githubusercontent.com/62321226/77824334-90374200-7134-11ea-9065-d5a7ca934322.png)
