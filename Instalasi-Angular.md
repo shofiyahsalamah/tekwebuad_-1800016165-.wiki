@@ -5,10 +5,10 @@ langkah-langkah pengerjaan
 2. lalu pasang angular-CLi dengan menginstall di cmd,  ketikkan npm install -g @angular/cli
 ![image](https://user-images.githubusercontent.com/62321226/77826095-00979080-7140-11ea-8888-3a2d331b127a.png)
 
-3. setelah proses installasi selesai. lalu cek dengan mengetikkan node -v, dan npm -v
+3. setelah proses installasi selesai. lalu untuk mengetahui versinya dengan mengetikkan node -v, dan npm -v
 ![image](https://user-images.githubusercontent.com/62321226/77826036-98e14580-713f-11ea-87f5-e5717539a9c9.png)
 
-4. lalu mendownload Git
+4. lalu mendownload Git. ini untuk mengunggah file ke github
 ![image](https://user-images.githubusercontent.com/62321226/77826126-2e7cd500-7140-11ea-9114-921ced0c925c.png)
 
 5. lalu ke cmd dan ketikkan ng new dream1800016165, setlah itu enter dan di yes, lalu pilih css lalu enter. dan tunggu sampai proses selesai
