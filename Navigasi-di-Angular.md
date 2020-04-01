@@ -33,3 +33,4 @@ Langkah-Langkah Pengerjaan
     ![image](https://user-images.githubusercontent.com/62321226/78165077-feea0780-7474-11ea-9f1d-9203325e8ce9.png)
 
 11. dan ini adalah hasilnya
+    ![image](https://user-images.githubusercontent.com/62321226/78165901-34432500-7476-11ea-8ced-cd0e26970a59.png)
