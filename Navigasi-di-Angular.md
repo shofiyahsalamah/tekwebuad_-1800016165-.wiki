@@ -1,10 +1,11 @@
 Langkah-Langkah Pengerjaan 
 
 1. pertama buka cmd ketikkan cd tekweb1800016165 enter, dan ketik lagi ng serve. untuk membuka localhost4200
-
+   ![image](https://user-images.githubusercontent.com/62321226/78163972-466f9400-7473-11ea-9c48-4d7430958e60.png)
 2. setelah itu buka di chrome localhostnya
 
 3. lalu buka sublime text file halaman-utama.html yang ada pada folder tekweb1800016165, dan coding seperti gambar dibawah ini
+  
 4. dan sesuaikan templateUrl di app.component.ts sesuai dengan halaman yang telah dibuat
 5. lalu buat halaman pages home, student, dan teacher di git bash folder tekweb1800016165 dengan mengetik :
   - ng generate component pages/home
