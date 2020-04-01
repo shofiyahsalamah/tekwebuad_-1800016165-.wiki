@@ -15,9 +15,10 @@ Langkah-Langkah Pengerjaan
   - ng generate component pages/home
   - ng generate component pages/student
   - ng generate component pages/teacher
+   ![image](https://user-images.githubusercontent.com/62321226/78164442-f3e2a780-7473-11ea-93e0-834be2e16d44.png)
 
 6. dan ini adalah file yang telah dibuat
-
+   ![image](https://user-images.githubusercontent.com/62321226/78164599-2c828100-7474-11ea-8738-5c729fd2e806.png)
 7. lalu buka file app.routing.module.ts, dan ketikkan seperti pada gambar di bawah ini
 
 8. lalu buka file home.component.html dan ketikkan seperti gambar di bawah ini
