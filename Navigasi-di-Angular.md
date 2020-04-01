@@ -4,9 +4,13 @@ Langkah-Langkah Pengerjaan
    ![image](https://user-images.githubusercontent.com/62321226/78163972-466f9400-7473-11ea-9c48-4d7430958e60.png)
 2. setelah itu buka di chrome localhostnya
 
-3. lalu buka sublime text file halaman-utama.html yang ada pada folder tekweb1800016165, dan coding seperti gambar dibawah ini
-  
+3. lalu buka sublime text file halaman-utama.html yang ada pada folder tekweb1800016165, dan coding seperti gambar dibawah 
+   ini
+  ![image](https://user-images.githubusercontent.com/62321226/78164144-820a5e00-7473-11ea-8fce-fcb3c9a52c4e.png)
+
+
 4. dan sesuaikan templateUrl di app.component.ts sesuai dengan halaman yang telah dibuat
+   ![image](https://user-images.githubusercontent.com/62321226/78164228-a5350d80-7473-11ea-81fe-7d409a6ae17b.png)
 5. lalu buat halaman pages home, student, dan teacher di git bash folder tekweb1800016165 dengan mengetik :
   - ng generate component pages/home
   - ng generate component pages/student
