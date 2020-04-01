@@ -19,10 +19,17 @@ Langkah-Langkah Pengerjaan
 
 6. dan ini adalah file yang telah dibuat
    ![image](https://user-images.githubusercontent.com/62321226/78164599-2c828100-7474-11ea-8738-5c729fd2e806.png)
+
 7. lalu buka file app.routing.module.ts, dan ketikkan seperti pada gambar di bawah ini
+   ![image](https://user-images.githubusercontent.com/62321226/78164876-aadf2300-7474-11ea-839b-d5611ee8df16.png)
 
 8. lalu buka file home.component.html dan ketikkan seperti gambar di bawah ini
+   ![image](https://user-images.githubusercontent.com/62321226/78164959-ce09d280-7474-11ea-99b4-8ad612a2e9b2.png)
 
 9. lalu buka file student.component.html dan ketikkan seperti gambar di bawah ini
+   ![image](https://user-images.githubusercontent.com/62321226/78165054-f5609f80-7474-11ea-9ff0-daa99e3bad85.png)
 
 10. lalu buka file teacher.component.html dan ketikkan seperti gambar di bawah ini
+    ![image](https://user-images.githubusercontent.com/62321226/78165077-feea0780-7474-11ea-9f1d-9203325e8ce9.png)
+
+11. dan ini adalah hasilnya
